@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+*.bak
+Background
+Background-custom
+assets/crown.svg
+assets/icon.svg
