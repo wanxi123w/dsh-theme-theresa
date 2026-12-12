@@ -113,7 +113,7 @@ node packages/theme-theresa/test/contrast.mjs     # 12 组 token 对的 WCAG 对
 **推荐**：下载 Release 里附带的 `*.tgz`（含素材）：
 
 ```sh
-dsh plugin --profile desktop add <tgz 的本地路径或 release 链接>
+dsh plugin --profile desktop add https://github.com/wanxi123w/dsh-theme-theresa/releases/download/v0.4.5/dsh-theme-theresa-0.4.5.tgz
 ```
 
 **仅源码**（不含素材，主题会自动降级）：
