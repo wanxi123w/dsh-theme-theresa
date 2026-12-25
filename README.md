@@ -34,6 +34,8 @@
 
 ## 安装与生效
 
+0.4.6 接入 DSH 路由准入：`/theresa/*` 路由显式要求认证并只允许 owner Peer 访问，同时声明 `engines.dsh`（DSH 0.2.3-alpha.4 及以上）。
+
 0.4.5 在读取已保存的主题开关后才注册徽记，修复与其他主题共装时重启后徽记回到宿主图标的问题。
 
 0.4.4 在返回主界面时，背景从近景柔和拉远，落在当前构图设置的缩放和焦点上。窗口重新获得焦点、设置页关闭或主会话区域重新出现时会触发。系统减少动态效果时直接显示最终画面。
@@ -113,7 +115,7 @@ node packages/theme-theresa/test/contrast.mjs     # 12 组 token 对的 WCAG 对
 **推荐**：下载 Release 里附带的 `*.tgz`（含素材）：
 
 ```sh
-dsh plugin --profile desktop add https://github.com/wanxi123w/dsh-theme-theresa/releases/download/v0.4.5/dsh-theme-theresa-0.4.5.tgz
+dsh plugin --profile desktop add https://github.com/wanxi123w/dsh-theme-theresa/releases/download/v0.4.6/dsh-theme-theresa-0.4.6.tgz
 ```
 
 **仅源码**（不含素材，主题会自动降级）：
